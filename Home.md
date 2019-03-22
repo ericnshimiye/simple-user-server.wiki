@@ -9,7 +9,7 @@
 - [<code>POST</code> api/users](https://github.com/ericnshimiye/simple-user-server/wiki/Add-user)
 
 ##### Update a user
-- <code>POST</code> api/users
+- <code>POST</code> api/users/:idUser
 
 ##### Delete a user
 - <code>DELETE</code> api/users/:idUsers
