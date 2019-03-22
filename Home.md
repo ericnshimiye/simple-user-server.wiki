@@ -14,3 +14,33 @@
 ##### Delete a user
 - <code>DELETE</code> api/users/:idUsers
 
+#### Overview
+
+#### User definition
+
+A user is define with this values:
+
+```JSON
+{
+  "idUser": 125,
+  "firstName": "Erica",
+  "lastName": "Miller",
+  "email": "erica.miller@notemail.com",
+  "birthday": "1989-09-15",
+  "gender": "female",
+  "superUser": false
+}
+```
+
+#### Validation
+
+The API implements fields validation. When there is an error regarding a certain field the api will return a response containing information about what field is in error. For example:
+
+```JSON
+{
+  "firstName": "First name field is required",
+  "birthday": "Birthday field is invalid. Must be in yyyy-mm-dd format.",
+}
+```
+
+
