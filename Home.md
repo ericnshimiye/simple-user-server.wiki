@@ -6,7 +6,7 @@
 - [<code>GET</code> api/users/:idUser](https://github.com/ericnsh/simple-user-server/User)
 
 ##### Add new user
-- [<code>POST</code> api/users](https://github.com/ericnsh/simple-user-server/Add-User)
+- [<code>POST</code> api/users](https://github.com/ericnsh/simple-user-server/Add-user)
 
 ##### Update a user
 - [<code>POST</code> api/users](https://github.com/ericnsh/simple-user-server/Update-User)
