@@ -12,7 +12,9 @@ Update user with idUser matching :idUser post param
 
 `birthday` Date required, format yyyy-mm-dd.
 
-`gender` required, allowed values: male, female or LGBTQQIP2SAA.
+`gender` String, required, allowed values: male, female or LGBTQQIP2SAA.
+
+`province` String.
 
 `superUser` Boolean required.
 
