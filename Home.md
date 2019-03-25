@@ -28,6 +28,7 @@ A user is define with this values:
   "email": "erica.miller@notemail.com",
   "birthday": "1989-09-15",
   "gender": "female",
+  "province": "Ontario",
   "superUser": false
 }
 ```
